@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-server — CLI over the persistent server-item store.
 //!
 //! Commands:
