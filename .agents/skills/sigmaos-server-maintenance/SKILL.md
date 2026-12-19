@@ -1,6 +1,6 @@
 ---
 name: sigmaos-server-maintenance
-description: Maintain SigmaOS-server (system): Server component for SigmaOS
+description: "Maintain SigmaOS-server (system): Server component for SigmaOS"
 ---
 
 # SigmaOS-server Maintenance & Parity Skill
