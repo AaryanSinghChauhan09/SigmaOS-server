@@ -7,7 +7,7 @@ description = "systemd service inventory and health report"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-server", "sigmaos-server"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
