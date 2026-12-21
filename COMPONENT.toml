@@ -3,7 +3,7 @@ name = "SigmaOS-server"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Server component for SigmaOS"
+description = "systemd service inventory and health report"
 upstream = []
 
 [contract]
