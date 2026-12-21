@@ -1,6 +1,6 @@
 # SigmaOS-server Component Wiki
 
-Server component for SigmaOS
+systemd service inventory and health report
 
 ## Component contract
 
