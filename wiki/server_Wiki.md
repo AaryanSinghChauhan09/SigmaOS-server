@@ -4,7 +4,7 @@ systemd service inventory and health report
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-server`, `sigmaos-server`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
