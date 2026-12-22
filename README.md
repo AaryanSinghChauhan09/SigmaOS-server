@@ -1,6 +1,6 @@
 # SigmaOS-server
 
-- **Description:** Server component for SigmaOS
+- **Description:** systemd service inventory and health report
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~182 non-empty LOC
 - **Tests:** `tests/` present
